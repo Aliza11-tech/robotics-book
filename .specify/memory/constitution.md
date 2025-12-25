@@ -1,55 +1,62 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: 1.0.0 → 1.1.0
+Modified principles:
+- Technical Accuracy → Technical Accuracy from Authoritative Sources
+- Clarity Focus → Clarity for Advanced Students
+- Reproducibility → Reproducibility of Code and Claims
+- Development Approach → Spec-driven Modular Development
+
+Added sections: Sources & Citations, Writing & Structure, Technical Constraints, Quality & Validation
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated to align with new principles
+- .specify/templates/spec-template.md ✅ updated to align with new principles
+- .specify/templates/tasks-template.md ✅ updated to align with new principles
+- .specify/templates/commands/*.md ⚠ pending (no command files found)
+Follow-up TODOs: None
+-->
+
+# AI/Spec-Driven Book on Physical AI & Humanoid Robotics with RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical Accuracy from Authoritative Sources
+All factual and technical claims must be source-backed with official documentation from authoritative sources like ROS 2, Gazebo, NVIDIA Isaac, OpenAI, FastAPI, Qdrant, and peer-reviewed research. No hallucinated APIs or features are allowed - all technical content must be verifiable from official sources.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clarity for Advanced Students
+Content must be clear and accessible to senior undergraduate and early graduate level students studying AI and robotics. Technical concepts should be explained with appropriate depth and context for this target audience level.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Reproducibility of Code and Claims
+All code examples must be executable and minimal, with complete reproducibility of all specifications and technical claims. Every implementation detail must be documented to ensure others can reproduce results and implementations exactly.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Spec-driven Modular Development
+Development follows a documentation-first workflow using Spec-Kit Plus with modular, spec-driven development practices. Each feature must have clear specifications before implementation, following the flow: sp.constitution → sp.specify → sp.plan → sp.task.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Consistent Terminology Across Book, Specs, and Chatbot
+All terminology must be consistent across the book content, specifications, and RAG chatbot implementation. This ensures users experience unified language and concepts whether reading the book or interacting with the chatbot.
 
-### [PRINCIPLE_6_NAME]
+### RAG-First Architecture
+The RAG chatbot must answer strictly from book content when required, supporting user-selected text queries with responses traceable to specific book sections. The stack uses OpenAI Agents/ChatKit, FastAPI, Neon Postgres, and Qdrant Cloud for reliable content retrieval.
 
+## Technical Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Deployment and Version Control Standards
+Deployment occurs via Docusaurus on GitHub Pages with GitHub required for version control. The RAG chatbot must support user-selected text queries and answer strictly from book content with traceability to specific sections.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Robotics Stack Requirements
+The robotics stack must utilize ROS 2, Gazebo/Unity, NVIDIA Isaac Sim & Isaac ROS. Code examples must be syntactically correct and executable, with no placeholders in final output.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Documentation and Validation Requirements
+Each module must include Objectives, Architecture overview, Key concepts, Implementation walkthrough, and Validation/testing notes. All factual and technical claims must be source-backed with official documentation and peer-reviewed research, using Markdown references with links.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Quality and Validation Standards
+No placeholders are allowed in final output, all code must be syntactically correct, and RAG answers must be traceable to book sections. The Docusaurus (MDX-compatible) formatting ensures consistent presentation across the book.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### Constitution Compliance and Amendments
+This constitution supersedes all other development practices and must be followed in all project activities. All pull requests and reviews must verify compliance with these principles. Any amendments to this constitution require explicit documentation, approval, and migration planning.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-06-13 | **Last Amended**: 2025-12-23

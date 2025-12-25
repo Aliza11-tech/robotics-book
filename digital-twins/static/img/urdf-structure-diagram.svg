@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="800"
+   height="600"
+   viewBox="0 0 800 600"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <title>URDF Structure Diagram</title>
+  <desc>Conceptual diagram showing URDF structure with links and joints for humanoid robots</desc>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- URDF Document Box -->
+  <rect x="300" y="20" width="200" height="60" fill="#43A047" stroke="#2E7D32" stroke-width="2" rx="8" ry="8"/>
+  <text x="400" y="50" font-family="Arial" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">URDF File</text>
+
+  <!-- Robot Element -->
+  <rect x="300" y="100" width="200" height="40" fill="#2196F3" stroke="#0D47A1" stroke-width="2" rx="5" ry="5"/>
+  <text x="400" y="125" font-family="Arial" font-size="14" fill="#ffffff" text-anchor="middle">&lt;robot&gt;</text>
+
+  <!-- Links Container -->
+  <rect x="150" y="160" width="500" height="120" fill="#E3F2FD" stroke="#2196F3" stroke-width="2" rx="10" ry="10"/>
+  <text x="400" y="175" font-family="Arial" font-size="14" fill="#0D47A1" text-anchor="middle" font-weight="bold">Links (Rigid Bodies)</text>
+
+  <!-- Individual Link Boxes -->
+  <rect x="170" y="190" width="100" height="30" fill="#90CAF9" stroke="#0D47A1" stroke-width="1" rx="5" ry="5"/>
+  <text x="220" y="210" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;link name="torso"&gt;</text>
+
+  <rect x="280" y="190" width="100" height="30" fill="#90CAF9" stroke="#0D47A1" stroke-width="1" rx="5" ry="5"/>
+  <text x="330" y="210" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;link name="head"&gt;</text>
+
+  <rect x="390" y="190" width="100" height="30" fill="#90CAF9" stroke="#0D47A1" stroke-width="1" rx="5" ry="5"/>
+  <text x="440" y="210" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;link name="arm"&gt;</text>
+
+  <rect x="500" y="190" width="100" height="30" fill="#90CAF9" stroke="#0D47A1" stroke-width="1" rx="5" ry="5"/>
+  <text x="550" y="210" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;link name="leg"&gt;</text>
+
+  <!-- Link Components -->
+  <rect x="170" y="230" width="100" height="20" fill="#BBDEFB" stroke="#0D47A1" stroke-width="1" rx="3" ry="3"/>
+  <text x="220" y="245" font-family="Arial" font-size="8" fill="#000000" text-anchor="middle">&lt;visual&gt;</text>
+
+  <rect x="280" y="230" width="100" height="20" fill="#BBDEFB" stroke="#0D47A1" stroke-width="1" rx="3" ry="3"/>
+  <text x="330" y="245" font-family="Arial" font-size="8" fill="#000000" text-anchor="middle">&lt;collision&gt;</text>
+
+  <rect x="390" y="230" width="100" height="20" fill="#BBDEFB" stroke="#0D47A1" stroke-width="1" rx="3" ry="3"/>
+  <text x="440" y="245" font-family="Arial" font-size="8" fill="#000000" text-anchor="middle">&lt;inertial&gt;</text>
+
+  <!-- Joints Container -->
+  <rect x="150" y="270" width="500" height="80" fill="#F3E5F5" stroke="#9C27B0" stroke-width="2" rx="10" ry="10"/>
+  <text x="400" y="285" font-family="Arial" font-size="14" fill="#7B1FA2" text-anchor="middle" font-weight="bold">Joints (Connections)</text>
+
+  <!-- Individual Joint Boxes -->
+  <rect x="200" y="300" width="120" height="30" fill="#E1BEE7" stroke="#7B1FA2" stroke-width="1" rx="5" ry="5"/>
+  <text x="260" y="320" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;joint name="neck"&gt;</text>
+
+  <rect x="340" y="300" width="120" height="30" fill="#E1BEE7" stroke="#7B1FA2" stroke-width="1" rx="5" ry="5"/>
+  <text x="400" y="320" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;joint name="shoulder"&gt;</text>
+
+  <rect x="480" y="300" width="120" height="30" fill="#E1BEE7" stroke="#7B1FA2" stroke-width="1" rx="5" ry="5"/>
+  <text x="540" y="320" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">&lt;joint name="hip"&gt;</text>
+
+  <!-- Joint Components -->
+  <rect x="200" y="340" width="120" height="15" fill="#D1C4E9" stroke="#7B1FA2" stroke-width="1" rx="3" ry="3"/>
+  <text x="260" y="352" font-family="Arial" font-size="8" fill="#000000" text-anchor="middle">&lt;parent&gt; &lt;child&gt;</text>
+
+  <!-- Visual Humanoid Robot -->
+  <g transform="translate(350, 400)">
+    <!-- Head -->
+    <circle cx="0" cy="-80" r="20" fill="#FFCCBC" stroke="#000000" stroke-width="2"/>
+
+    <!-- Torso -->
+    <rect x="-15" y="-50" width="30" height="60" fill="#E0E0E0" stroke="#000000" stroke-width="2"/>
+
+    <!-- Left Arm -->
+    <line x1="15" y1="-40" x2="45" y2="-20" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+    <line x1="45" y1="-20" x2="70" y2="0" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Right Arm -->
+    <line x1="-15" y1="-40" x2="-45" y2="-20" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-45" y1="-20" x2="-70" y2="0" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Left Leg -->
+    <line x1="10" y1="10" x2="10" y2="70" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+    <line x1="10" y1="70" x2="15" y2="100" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Right Leg -->
+    <line x1="-10" y1="10" x2="-10" y2="70" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-10" y1="70" x2="-15" y2="100" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Labels for Humanoid Robot -->
+  <text x="350" y="460" font-family="Arial" font-size="12" fill="#000000" text-anchor="middle">Humanoid Robot</text>
+  <text x="350" y="475" font-family="Arial" font-size="10" fill="#000000" text-anchor="middle">(Visual Representation)</text>
+
+  <!-- Connection Arrows -->
+  <path d="M 400 80 C 400 100, 400 100, 400 140" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 400 140 C 400 160, 400 160, 400 190" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 400 280 C 400 300, 400 300, 400 330" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Arrowhead Marker Definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7"
+      refX="10" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#000000" />
+    </marker>
+  </defs>
+
+  <!-- Legend -->
+  <rect x="50" y="520" width="700" height="70" fill="none" stroke="#000000" stroke-width="1"/>
+  <text x="60" y="540" font-family="Arial" font-size="14" fill="#000000" font-weight="bold">Legend:</text>
+  <circle cx="60" cy="560" r="6" fill="#43A047"/>
+  <text x="75" y="565" font-family="Arial" font-size="12" fill="#000000">URDF File</text>
+  <circle cx="170" cy="560" r="6" fill="#2196F3"/>
+  <text x="185" y="565" font-family="Arial" font-size="12" fill="#000000">Robot Element</text>
+  <circle cx="280" cy="560" r="6" fill="#90CAF9"/>
+  <text x="295" y="565" font-family="Arial" font-size="12" fill="#000000">Link</text>
+  <circle cx="370" cy="560" r="6" fill="#E1BEE7"/>
+  <text x="385" y="565" font-family="Arial" font-size="12" fill="#000000">Joint</text>
+  <circle cx="460" cy="560" r="6" fill="#FFCCBC"/>
+  <text x="475" y="565" font-family="Arial" font-size="12" fill="#000000">Robot Visualization</text>
+</svg>

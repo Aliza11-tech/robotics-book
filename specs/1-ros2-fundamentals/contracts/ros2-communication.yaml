@@ -1,0 +1,71 @@
+# API Contract: ROS 2 Node Communication
+
+**Feature**: 1-ros2-fundamentals
+**Date**: 2025-12-23
+
+## Overview
+
+This document defines the communication contracts between Python agents and ROS 2 nodes using rclpy, focusing on the patterns for publishing, subscribing, and service calls.
+
+## Publisher Contract
+
+### Topic: `/robot_commands`
+- **Message Type**: `std_msgs/msg/String`
+- **Purpose**: Send high-level commands from Python AI agents to robot controllers
+- **QoS Profile**: Default (Reliable, KeepLast 10)
+- **Publisher**: Python Agent Node
+- **Subscribers**: Robot Controller Nodes
+
+#### Message Format
+```
+data: string
+```
+- `data`: Command string (e.g., "move_forward", "turn_left", "grip_object")
+
+## Subscriber Contract
+
+### Topic: `/sensor_data`
+- **Message Type**: `sensor_msgs/msg/JointState`
+- **Purpose**: Receive sensor feedback from robot sensors to Python agents
+- **QoS Profile**: Default (Reliable, KeepLast 10)
+- **Publisher**: Robot Sensor Nodes
+- **Subscribers**: Python Agent Node
+
+#### Message Format
+```
+header: std_msgs/Header
+name: string[]
+position: double[]
+velocity: double[]
+effort: double[]
+```
+
+## Service Contract
+
+### Service: `/execute_action`
+- **Service Type**: `std_srvs/srv/Trigger`
+- **Purpose**: Execute specific robot actions synchronously
+- **Server**: Robot Action Executor Node
+- **Clients**: Python Agent Node
+
+#### Request Format
+```
+# Empty request
+```
+
+#### Response Format
+```
+success: bool
+message: string
+```
+
+## Node Interface Contract
+
+### Python Agent Node
+- **Name**: `python_ai_agent`
+- **Publishers**:
+  - `/robot_commands` (std_msgs/msg/String)
+- **Subscribers**:
+  - `/sensor_data` (sensor_msgs/msg/JointState)
+- **Service Clients**:
+  - `/execute_action` (std_srvs/srv/Trigger)
